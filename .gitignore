@@ -1,0 +1,15 @@
+# Qt build artifacts
+*.o
+*.app
+moc_*.cpp
+moc_predefs.h
+Makefile*
+*.pro.user
+.qmake.stash
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/c_cpp_properties.json
+.vscode/settings.json
